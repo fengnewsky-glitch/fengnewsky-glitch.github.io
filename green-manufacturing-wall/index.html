@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#041931">
+<title>绿色智造 · 中药智能制造互动展厅</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="assets/exhibits.png" as="image">
+<link rel="stylesheet" href="exhibit.css">
+<script src="content.js" defer></script>
+<script src="hall.js" defer></script>
+<script src="river.js" defer></script>
+</head>
+<body>
+<main id="hall">
+<div class="scenery" aria-hidden="true">
+<canvas id="mountains"></canvas>
+<div class="light"></div>
+<canvas id="river"></canvas>
+<div class="towers"></div>
+</div>
+<header>
+<div class="brand">
+<svg class="flower" viewBox="-50 -50 100 100" aria-hidden="true">
+<defs><g id="petal" fill="none" stroke="currentColor" stroke-width="2.35"><path d="M-4.5 -13L-9 -34Q-10 -42 0 -46Q10 -42 9 -34L4.5 -13Q0 -10 -4.5 -13Z"/><circle cy="-34" r="4.4"/><path d="M0 -24V-17"/></g></defs>
+<circle r="8" fill="#ff5347"/>
+<use href="#petal"/><use href="#petal" transform="rotate(30)"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(150)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(210)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(300)"/><use href="#petal" transform="rotate(330)"/>
+</svg>
+<h1>绿色智造</h1><span>GREEN<br>MANUFACTURING</span>
+</div>
+<div class="actions">
+<span class="hint"><svg viewBox="0 0 32 32"><path d="M5 15a8 8 0 1 1 14 0M1 10A11 11 0 0 1 23 10M10 21V10a2 2 0 0 1 4 0v7l1-1q3-2 4 1q3-2 5 1q4-1 4 4l-2 8H13l-8-8q-2-4 2-3z"/></svg>轻触展品，探索智造工艺</span>
+<button id="full" aria-label="进入全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button>
+</div>
+</header>
+<div id="zones"></div>
+</main>
+</body></html>
