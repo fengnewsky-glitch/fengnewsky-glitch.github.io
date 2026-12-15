@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f9f5ef"><meta name="description" content="丸承三百载 · 浅蓝岭南科技风互动演示，探索丸剂生产演变。">
+<title>丸承三百载 · 岭南科技互动</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+ <header class="masthead"><p class="eyebrow">一粒药丸 · 一脉传承</p><h1>丸承三百载</h1><div class="title-rule"><i></i></div></header>
+ <div class="viewtools"><button id="reset" hidden>返回首页</button><button id="seams" aria-pressed="false">拼缝参考</button></div>
+ <p class="mobile-tip">左右滑动查看四阶段 · 轻触图标展开</p>
+ <nav class="mobile-stages" aria-label="切换四个阶段"><button data-jump="0">01 源起</button><button data-jump="1">02 汇流</button><button data-jump="2">03 提速</button><button data-jump="3">04 智造</button></nav>
+ <section class="exhibition" aria-label="丸剂生产演变四阶段">
+  <svg class="connection" viewBox="0 0 1200 220" aria-hidden="true"><defs><radialGradient id="pill"><stop offset="0" stop-color="#ff9a85"/><stop offset=".45" stop-color="#d63a3a"/><stop offset="1" stop-color="#a8242a"/></radialGradient></defs><path id="route" d="M180 100C310 210 420 0 510 110S650 190 710 100S890 70 1030 120"/><g id="travellers"></g></svg>
+  <article class="stage origin" data-stage="0">
+   <button class="stage-button" data-open="0" aria-expanded="false"><span class="art"></span><span class="plaque"><strong><em>01</em> 源起</strong><span>竹匾上的手工时代</span></span><span class="touch-hint">轻触展开 <b>＋</b></span></button>
+   <section id="origin-panel" class="panel" hidden aria-label="源起阶段内容">
+    <nav class="topics" aria-label="源起三个栏目"><button data-topic="history">老号并立</button><button data-topic="process">手工成型</button><button data-topic="experience">经验判定</button></nav>
+    <div id="detail" aria-live="polite"></div>
+    <footer class="panel-footer"><button id="intro-back" hidden>‹ 阶段介绍</button><button data-close="0">收起本阶段 ⌃</button></footer>
+   </section>
+  </article>
+  <article class="stage" data-stage="1"><button class="stage-button" data-open="1" aria-expanded="false"><span class="art"></span><span class="plaque"><strong><em>02</em> 汇流</strong><span>公私合营与半机械化</span></span><span class="touch-hint">轻触查看 <b>＋</b></span></button><div class="teaser" hidden><b>公私合营与半机械化</b><p>从手工竹匾走向机械辅助，铜锅转动，制丸工艺进入新的阶段。</p><small>本次先展示图标与过渡动效，详细内容待深化。</small><button data-close="1">收起 ⌃</button></div></article>
+  <article class="stage" data-stage="2"><button class="stage-button" data-open="2" aria-expanded="false"><span class="art"></span><span class="plaque"><strong><em>03</em> 提速</strong><span>工艺现代化的三级跳</span></span><span class="touch-hint">轻触查看 <b>＋</b></span></button><div class="teaser" hidden><b>工艺现代化的三级跳</b><p>从独立设备到机械联动，药丸沿生产线流转，生产效率持续提升。</p><small>本次先展示图标与过渡动效，详细内容待深化。</small><button data-close="2">收起 ⌃</button></div></article>
+  <article class="stage" data-stage="3"><button class="stage-button" data-open="3" aria-expanded="false"><span class="art"></span><span class="plaque"><strong><em>04</em> 智造</strong><span>从联动线到智慧工厂</span></span><span class="touch-hint">轻触查看 <b>＋</b></span></button><div class="teaser" hidden><b>从联动线到智慧工厂</b><p>机械臂与数字信息连接，呈现现代制丸的智能化图景。</p><small>本次先展示图标与过渡动效，详细内容待深化。</small><button data-close="3">收起 ⌃</button></div></article>
+ </section>
+ <div class="seam-overlay" aria-hidden="true"><i></i><i></i></div>
+ <p class="bottom-instruction"><span></span>轻触图标，探索制丸演变<span></span></p>
+</main>
+<script src="app.js"></script>
+</body></html>
