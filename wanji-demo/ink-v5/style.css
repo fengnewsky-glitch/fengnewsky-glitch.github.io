@@ -1,0 +1,27 @@
+body{background:#faf2e3;font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+main {background:radial-gradient(ellipse at 51% 18%,#fffcf3 10%,#faf1df 65%,#e8d5b9 120%)}
+body:has(.dark){background:#000}body:has(.white){background:white}
+#name{transition:transform .58s cubic-bezier(.2,.86,.25,1)}
+#entries .lift,#entries .caption{transition:transform .58s cubic-bezier(.18,.82,.2,1),opacity .36s}
+#entries .hit{pointer-events:all}
+#entries .btn .caption,#entries .lift,.guide-text{pointer-events:none}
+#entries .btn:hover .caption{filter:brightness(1.24)}
+#entries .btn:active .caption{filter:brightness(1.4)}
+#trail{pointer-events:none}
+#content .btn:active .over{transform:scale(.96)}
+#content .btn:hover .over{filter:brightness(1.08)}
+#content .inkfont,.kai{font-family:KaiTi,STKaiti,"Kaiti SC","Microsoft YaHei","PingFang SC",sans-serif}
+#tools{opacity:.9}
+.central #entries .btn[aria-expanded="false"][data-id="open1"] .caption,.central #entries .btn[aria-expanded="false"][data-id="open2"] .caption{opacity:.62}
+.central #entries .btn[aria-expanded="true"] .inkpad{filter:url(#redMark)}
+#tools:hover{opacity:1}
+.fan{animation:spin 4s linear infinite}
+.growBar{transform-origin:left;transform-box:fill-box;animation:extend .75s cubic-bezier(.21,.75,.24,1)}
+@keyframes extend{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.photoFade{animation:fadeIn .54s ease both}
+@keyframes fadeIn{from{opacity:0}}
+#stage text{pointer-events:none}
+#stage .btn:focus-visible .hit{stroke:#2385ab;stroke-width:3}
+#stage .btn .hit{pointer-events:all}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+
