@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#041931">
+<title>绿色智造 4K · 中药智能制造互动展厅</title>
+<link rel="icon" href="data:,">
+
+<link rel="stylesheet" href="exhibit.css">
+<script src="content.js" defer></script>
+<script src="art.js" defer></script>
+<script src="sound.js" defer></script>
+<script src="hall.js" defer></script>
+<script src="river.js" defer></script>
+</head>
+<body>
+<main id="hall">
+<div class="scenery" aria-hidden="true">
+<canvas id="mountains"></canvas>
+<div class="light"></div>
+<canvas id="river"></canvas>
+<div class="towers"></div>
+</div>
+<header>
+<div class="brand">
+<h1>绿色智造</h1><span>GREEN<br>MANUFACTURING</span>
+</div>
+<div class="actions">
+<span class="hint"><svg viewBox="0 0 32 32"><path d="M5 15a8 8 0 1 1 14 0M1 10A11 11 0 0 1 23 10M10 21V10a2 2 0 0 1 4 0v7l1-1q3-2 4 1q3-2 5 1q4-1 4 4l-2 8H13l-8-8q-2-4 2-3z"/></svg>轻触展品，探索智造工艺</span>
+<button id="sound" aria-label="音效" aria-pressed="true" title="关闭音效"><svg viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z"/><path class="waves" d="M15 9Q18 12 15 15M18 6Q24 12 18 18"/><path class="mute" d="M16 10L21 15M16 15L21 10"/></svg></button>
+<button id="full" aria-label="进入全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button>
+</div>
+</header>
+<div id="zones"></div>
+</main>
+</body></html>
